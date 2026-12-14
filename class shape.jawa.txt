@@ -1,0 +1,36 @@
+import java.util Scanner;
+class Student1 {
+Stirng usn,name,branch,phone;
+void main(){
+Scanner sc=new Scanner(System.in);
+System.out.print("Enter USN:");
+usn=sc.nextline();
+System.out.print("Enter Name:");
+name=sc.nextline();
+System.out.print("Enter Branch:");
+branch=sc.nextline();
+System.out.print("Enter Phone:");
+phone=sc.nextline();
+}
+void display(){
+System.out.printin(usn + "\t" +name + "\t" + branch + "t\" + phone);
+}
+}
+public class StudentDemo1 {
+pulic static void main(string[]args){
+Scanner sc = new Scanner(System.in);
+System.out.print("enter number of Students:");
+int n= sc.nextInt();
+Student1 s[]=new Student1[n];
+for(int i=0; i<n; i++){
+S[i]=new Student1();
+System.out.print\n("\n enter details of Student".+(i+1));
+S[i].read();
+}
+System.out.print\n("\nUSN\tName\tbranch\tphone");
+System.out.print\n("----------------");
+for(int i=0; i<n; i++){
+S[i].display();
+}
+}
+}
